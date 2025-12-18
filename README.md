@@ -3,10 +3,8 @@
 A tiny command-line habit tracker that stores habits in JSON.
 
 ## Run
-Activate venv:
-- `source .venv/bin/activate`
-
-Commands:
-- `python src/cli.py add "Drink water"`
-- `python src/cli.py list`
-- `python src/cli.py done 1`
+git clone https://github.com/harrisonlee0808-alt/habit-tracker.git
+cd habit-tracker
+python3 -m venv .venv
+source .venv/bin/activate
+python src/cli.py list

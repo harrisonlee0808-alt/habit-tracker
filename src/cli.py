@@ -1,7 +1,7 @@
 import argparse
 from pathlib import Path
 
-from src.habits import load_habits, save_habits, add_habit, mark_done
+from habits import load_habits, save_habits, add_habit, mark_done
 
 
 DEFAULT_PATH = Path("data/habits.json")
